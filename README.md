@@ -1,9 +1,8 @@
-# Banzai / SystemMonitor — binario de prueba de EDR
+# Banzai / SystemMonitor
 
-Simulador de adversario para laboratorio. Sirve para medir **detección y respuesta** de un EDR
-(CrowdStrike y otros) sobre persistencia, inyección de procesos y evasión.
+Simulador de adversario para laboratorio. Sirve para medir **detección y respuesta** sobre persistencia, inyección de procesos y evasión.
 
-> Solo para VMs de laboratorio con autorización por escrito. No usar en producción.
+> Solo para laboratorio con autorización por escrito. No usar en producción.
 
 ---
 
