@@ -1,0 +1,6 @@
+# Artefactos de compilacion
+obj/
+bin/
+*.o
+*.exe
+*.zip
